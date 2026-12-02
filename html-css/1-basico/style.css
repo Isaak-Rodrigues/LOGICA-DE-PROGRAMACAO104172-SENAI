@@ -9,7 +9,14 @@ body {
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS',      sans-serif;
     font-size: 15px;
     /* color: orange; */
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf9AYeKwrjubhkVHMAseTV4_kqTw_ZeGobpwz6Z-vydw&s=10) ;
+    background-position: center;
+background-size: cover;
+background-repeat: no-repeat;
+background-attachment: fixed;
+
 }
+
 
 h1 {
     color: rgb(72, 18, 104);
@@ -18,3 +25,26 @@ h1 {
     /* margin: 60px; */
     margin-bottom: 30px;
 }
+
+p{
+    margin: 20px;
+    color:rgb(39, 36, 179)
+}
+
+.paragrafo-1{color: blueviolet;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+a {
+    display: block;
+    color:brown;
+    text-decoration: none;
+    margin: 5px;
+    text-align: center;
+}
+
+button {
+    display: block;
+    margin: 5px auto;
+}
+
