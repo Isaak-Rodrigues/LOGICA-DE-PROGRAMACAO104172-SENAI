@@ -11,5 +11,9 @@ def home():
 def sobre():
     return render_template('sobre.html')
 
+@app.route('/servicos')
+def servicos():
+    return render_template('servicos.html')
+
 if __name__ == '__main__':
     app.run(debug=True)
