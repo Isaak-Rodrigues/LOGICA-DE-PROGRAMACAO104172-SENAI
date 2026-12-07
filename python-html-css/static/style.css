@@ -4,6 +4,31 @@
     BOX-SIZING: 0;
 }
 
+body{
+
+background-position: center;
+background-size: cover;
+background-repeat: no-repeat;
+background-attachment: fixed;
+
+}
+
+.body-index{
+    background-image: url(img/bg-index.webp)
+}
+
+.body-servico {
+    background-image: url(img/images.jpg)
+}
+
+.body-sobre {
+    background-image: url(img/bg-sobre.jpg)
+}
+
+
+
+
+
 h1 {
     font-size: 35;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
@@ -14,3 +39,4 @@ p{
     font-size:20;
     color:rgb(100, 9, 136)
 }
+
