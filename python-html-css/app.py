@@ -1,5 +1,4 @@
-#PIP INSTALL FLASK
-
+#pip install flask
 from flask import Flask, render_template
 
 app = Flask(__name__)
@@ -9,7 +8,7 @@ def home():
     return render_template('index.html')
 
 @app.route('/sobre')
-def home():
+def sobre():
     return render_template('sobre.html')
 
 if __name__ == '__main__':
